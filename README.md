@@ -18,5 +18,3 @@ Install [Ollama](https://ollama.com/download), then:
     pip install -r requirements.txt -r requirements-dev.txt
     pytest
     python agent.py
-
-Built with help from Claude.
